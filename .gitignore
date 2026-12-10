@@ -1,6 +1,11 @@
-API/.vs
-API/API/bin/
-API/API/obj/
+baohiem/*.vs
+baohiem/api/bin
+baohiem/api/obj
+
+baohiem/app/bin
+baohiem/app/obj
+
+
 
 Docs/~$Master Plan.xlsx
 
