@@ -1,6 +1,23 @@
 @api_HostAddress = http://localhost:5186
 
-GET {{api_HostAddress}}/weatherforecast/
-Accept: application/json
+### ==========================================
+### 5. PAYMENTS (Thanh toán)
+### ==========================================
 
-###
+### Danh sách giao dịch thanh toán (Đã đăng nhập)
+GET {{api_HostAddress}}/api/payments?page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Chi tiết 1 giao dịch thanh toán (Đã đăng nhập)
+GET {{api_HostAddress}}/api/payments/1
+Authorization: Bearer {{token}}
+
+### Thanh toán hóa đơn (Đã đăng nhập - tự động kích hoạt hợp đồng)
+POST {{api_HostAddress}}/api/payments
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "maHoaDon": 1,
+  "pttt": "chuyenkhoan"
+}
